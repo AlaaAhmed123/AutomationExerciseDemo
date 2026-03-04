@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-04T02:35:20 EET" name="AutomationSuite" finished-at="2026-03-04T02:36:22 EET" duration-ms="62354">
+    <groups>
+    </groups>
+    <test started-at="2026-03-04T02:35:20 EET" name="AuthenticationTests" finished-at="2026-03-04T02:36:22 EET" duration-ms="62354">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:20 EET" name="setup" finished-at="2026-03-04T02:35:26 EET" duration-ms="6820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Test_Case_2_Login_User_with_correct_email_password()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:26 EET" name="Test_Case_2_Login_User_with_correct_email_password" finished-at="2026-03-04T02:35:32 EET" duration-ms="5218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test_Case_2_Login_User_with_correct_email_password -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:32 EET" name="tearDown" finished-at="2026-03-04T02:35:32 EET" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:32 EET" name="setup" finished-at="2026-03-04T02:35:38 EET" duration-ms="5967" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Test_Case_3_Login_User_with_incorrect_email_password()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:38 EET" name="Test_Case_3_Login_User_with_incorrect_email_password" finished-at="2026-03-04T02:35:41 EET" duration-ms="3501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test_Case_3_Login_User_with_incorrect_email_password -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:41 EET" name="tearDown" finished-at="2026-03-04T02:35:41 EET" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:41 EET" name="setup" finished-at="2026-03-04T02:35:46 EET" duration-ms="4890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Test_Case_4_Logout_User()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:46 EET" name="Test_Case_4_Logout_User" finished-at="2026-03-04T02:35:53 EET" duration-ms="6274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test_Case_4_Logout_User -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@6989da5e]" started-at="2026-03-04T02:35:53 EET" name="tearDown" finished-at="2026-03-04T02:35:53 EET" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.ContactUsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ContactUsTest@510f3d34]" started-at="2026-03-04T02:36:12 EET" name="setup" finished-at="2026-03-04T02:36:17 EET" duration-ms="4749" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Test_Case_6_ContactUs()[pri:0, instance:tests.ContactUsTest@510f3d34]" started-at="2026-03-04T02:36:17 EET" name="Test_Case_6_ContactUs" finished-at="2026-03-04T02:36:22 EET" duration-ms="4656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test_Case_6_ContactUs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ContactUsTest@510f3d34]" started-at="2026-03-04T02:36:22 EET" name="tearDown" finished-at="2026-03-04T02:36:22 EET" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ContactUsTest -->
+      <class name="tests.RegisterTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.RegisterTest@6ad82709]" started-at="2026-03-04T02:35:53 EET" name="setup" finished-at="2026-03-04T02:35:58 EET" duration-ms="4958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Test_Case_1_Register_User()[pri:0, instance:tests.RegisterTest@6ad82709]" started-at="2026-03-04T02:35:58 EET" name="Test_Case_1_Register_User" finished-at="2026-03-04T02:36:06 EET" duration-ms="8491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test_Case_1_Register_User -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@6ad82709]" started-at="2026-03-04T02:36:06 EET" name="tearDown" finished-at="2026-03-04T02:36:06 EET" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.RegisterTest@6ad82709]" started-at="2026-03-04T02:36:06 EET" name="setup" finished-at="2026-03-04T02:36:09 EET" duration-ms="3040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Test_Case_5_Register_User_with_existing_email()[pri:0, instance:tests.RegisterTest@6ad82709]" started-at="2026-03-04T02:36:09 EET" name="Test_Case_5_Register_User_with_existing_email" finished-at="2026-03-04T02:36:12 EET" duration-ms="2954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test_Case_5_Register_User_with_existing_email -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@6ad82709]" started-at="2026-03-04T02:36:12 EET" name="tearDown" finished-at="2026-03-04T02:36:12 EET" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RegisterTest -->
+    </test> <!-- AuthenticationTests -->
+  </suite> <!-- AutomationSuite -->
+</testng-results>
